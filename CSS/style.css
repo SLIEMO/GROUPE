@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 65px;
+
+}
+
+nav ul li{
+    list-style: none;
+}
+
+.bat{
+    border: none;
+    background: none;
+    width: 70px;
+    margin-top: 25%;
+}
+
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+.para{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20%;
+
+}
+
+.para h1{
+    font-size: 80px;
+}
+
+.carte{
+    background-color: blueviolet;
+    border-radius: 350px;   
+    width: 45pcpx;
+}
+
+.carte img{
+    display: flex;
+    row-gap: 23px;
+}
+
+.vv{
+    display: flex;
+    gap: 45px;
+    margin-top: 20px;
+}
+
+
+.btn{
+    background-color: blueviolet;
+    color: azure;
+    padding: 13px;
+    border-radius: 12px;
+    text-decoration-line:none;
+    font-weight: bold;
+}
+
+.video{
+     border: 1px solid #ccc;
+     color: rgb(37, 37, 37);
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    text-decoration-line:none;
+}
+
+.pour{
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+.pour li{
+    list-style: none;
+    font-weight: bold;
+    color: azure;
+    font-size: 35px;
+}
+
+.pour li img{
+    width: 45px;
+}
+
+.flex{
+    display: flex;
+    gap: 13px;
+}
+
+
+.sect2 h2{
+    text-align: center;
+    margin-top: 23px;
+}
+
+.sect-champ{
+   display: flex;
+   justify-content: center;
+   margin-top: 15px;
+   gap: 12px;
+}
+
+
+.sect-champ input{
+    border: 1px solid #ccc;
+}
+
+.div-sect2{
+    display: flex;
+    margin: 134px;
+}
+
+
+.parent{
+    background: linear-gradient( #942494, #f048b8);
+    padding: 15px;
+    
+}
+
+
+.parent h2{
+    text-align: center;
+    color: azure;
+}
+
+.parent p{
+    text-align: center;
+    color: azure;
+}
+
+
+.carte2 img{
+    width: 65%;
+    border-radius: 25%;
+}
+
+.div-img{
+    display: flex;
+    gap: 15px;
+}
+
+.crt img{
+    width: 65%;
+    
+}
+
+.gre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.chr{
+    background-color: #942494;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    width: 25%;
+}
+
+.chr img{
+  width: 55%; 
+  margin: 14%;
+}
+
+
+
+
+footer{
+    background: azure;
+    border: 1px solid#ccc;
+    text-align: center;
+}
